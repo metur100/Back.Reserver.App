@@ -10,7 +10,7 @@ Texts match the app as of `main` on 2026-11-02 and are identical in substance to
 Character limits are checked with `node scripts/check-store-texts.mjs` (run in `apps/mobile`; counts every `(max N)`
 block in this file in Unicode code points). Results are in §10.
 
-Related: [docs/STORE_RELEASE.md](../../../../docs/STORE_RELEASE.md) (privacy rationale §6, push §7, Universal Links §8,
+Related: [docs/STORE_RELEASE.md](../../docs/STORE_RELEASE.md) (privacy rationale §6, push §7, Universal Links §8,
 checklist §10).
 
 > **Status 2026-11-02:** privacy policy, imprint, support page and account-deletion page on `reserver.gentlegroup.de`

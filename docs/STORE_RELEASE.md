@@ -5,9 +5,9 @@
 > 1.0.0 (**versionCode 3**, `backreserve-1.0.0-3-release.aab`, built and verified 2026-11-02; versionCode 2 is
 > superseded – do not upload it) against the production API, the upload keystore, Play graphics from real emulator
 > captures of the release build, and a copy-paste sheet for every Play Console field in
-> [`apps/mobile/store-assets/android/GOOGLE-PLAY-CONSOLE.md`](../apps/mobile/store-assets/android/GOOGLE-PLAY-CONSOLE.md).
+> [`store-assets/android/GOOGLE-PLAY-CONSOLE.md`](../store-assets/android/GOOGLE-PLAY-CONSOLE.md).
 > iOS: listing texts, review notes, age rating / privacy answers and iPhone 6.9" / 6.3" / iPad 13" screenshots are in
-> [`apps/mobile/store-assets/ios/APP-STORE-CONNECT.md`](../apps/mobile/store-assets/ios/APP-STORE-CONNECT.md); no iOS
+> [`store-assets/ios/APP-STORE-CONNECT.md`](../store-assets/ios/APP-STORE-CONNECT.md); no iOS
 > build exists yet (EAS Build needed, no Mac).
 > Done on 2026-11-02 (in versionCode/build 3): complete privacy policy and imprint, account
 > deletion page and support page on the landing site; privacy/imprint links inside the app (Apple 5.1.1(i));
@@ -70,10 +70,10 @@ Generated in brand colours by `npm run generate:assets` (`scripts/generate-asset
 | `notification-icon.png` 96×96 | Android notification small icon | white on transparent |
 | `favicon.png` | web preview | – |
 
-Google Play listing graphics are in `apps/mobile/store-assets/android/`: `icon-512.png` (512×512, opaque),
+Google Play listing graphics are in `store-assets/android/`: `icon-512.png` (512×512, opaque),
 `feature-graphic-1024x500.png` (24-bit PNG, no transparency), 8 phone screenshots (1080×1920) and 8 screenshots each
 for 7" (1200×2134) and 10" tablets (1620×2880). App Store screenshots and `app-icon-1024.png` are in
-`apps/mobile/store-assets/ios/` (§5).
+`store-assets/ios/` (§5).
 
 ## 4. Store listings
 
@@ -81,8 +81,8 @@ All store texts (names, subtitles, short/full descriptions, keywords, promotiona
 category, contact and URLs, age-rating and privacy answers are maintained in two copy-paste sheets – edit them there,
 not here:
 
-- Google Play: [`apps/mobile/store-assets/android/GOOGLE-PLAY-CONSOLE.md`](../apps/mobile/store-assets/android/GOOGLE-PLAY-CONSOLE.md)
-- App Store Connect: [`apps/mobile/store-assets/ios/APP-STORE-CONNECT.md`](../apps/mobile/store-assets/ios/APP-STORE-CONNECT.md)
+- Google Play: [`store-assets/android/GOOGLE-PLAY-CONSOLE.md`](../store-assets/android/GOOGLE-PLAY-CONSOLE.md)
+- App Store Connect: [`store-assets/ios/APP-STORE-CONNECT.md`](../store-assets/ios/APP-STORE-CONNECT.md)
 
 Languages: German (de-DE) is the primary and only app language; both sheets also contain an optional en-US listing.
 Every length-limited field is a `(max N)` block; check them with `cd apps/mobile && node scripts/check-store-texts.mjs`
@@ -326,4 +326,4 @@ The running app shows the API it talks to under Team-Bereich → Konto ("Server:
 - [ ] `assetlinks.json` / `apple-app-site-association` deployed and verified
 
 **Reminder: nothing has been submitted to any store yet.** Field-by-field sheets:
-`apps/mobile/store-assets/android/GOOGLE-PLAY-CONSOLE.md` and `apps/mobile/store-assets/ios/APP-STORE-CONNECT.md`.
+`store-assets/android/GOOGLE-PLAY-CONSOLE.md` and `store-assets/ios/APP-STORE-CONNECT.md`.

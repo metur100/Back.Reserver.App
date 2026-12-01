@@ -1,6 +1,6 @@
 // Google Play feature graphic (1024×500, opaque PNG) from a raw release-build capture of the pickup-code screen.
 // Usage (needs @napi-rs/canvas via NODE_PATH, see store-screenshots.mjs):
-//   node scripts/store-feature-graphic.mjs <raw c4-confirmation.png> store-assets/android/feature-graphic-1024x500.png [cropTop]
+//   node scripts/store-feature-graphic.mjs <raw c4-confirmation.png> ../../store-assets/android/feature-graphic-1024x500.png [cropTop]
 import { createRequire } from 'node:module';
 import { writeFileSync } from 'node:fs';
 

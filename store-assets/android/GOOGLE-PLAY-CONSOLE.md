@@ -15,7 +15,7 @@ block in this file; results in §8). The App Store counterpart is
 | App or game | App · Free · no in-app purchases (customers pay in the bakery; bakeries' subscriptions are not sold via Play) |
 | Backend | production API `https://backreserve.runasp.net`, web app `https://reserver-app.gentlegroup.de` |
 
-Related docs: [docs/STORE_RELEASE.md](../../../../docs/STORE_RELEASE.md) (privacy rationale §6, build steps §9,
+Related docs: [docs/STORE_RELEASE.md](../../docs/STORE_RELEASE.md) (privacy rationale §6, build steps §9,
 pre-submission checklist §10).
 
 > **Status 2026-11-02 (after the store-readiness fixes):**
@@ -184,8 +184,8 @@ BackReserve is a service for local bakeries. Products, prices, pickup times and 
 
 ### Graphics (same files for both languages)
 
-All files are in `apps/mobile/store-assets/android/` (absolute:
-`C:\Users\TurkesMedin\repos\Medin\BackReserve\apps\mobile\store-assets\android\`). Screenshots are real captures of
+All files are in `store-assets/android/` (absolute:
+`C:\Users\TurkesMedin\repos\Medin\BackReserve\store-assets\android\`). Screenshots are real captures of
 the **release build** (versionCode 2; checked against versionCode 3 – none of the 8 screens changed) on the Android emulator against the production API with the review bakery
 “Bäckerei Berkcan” (fictitious customers, `@example.com` addresses), Android demo mode for a clean status bar (09:30,
 full battery/Wi-Fi, no notifications), framed with a headline. Regenerate with `scripts/store-screenshots.mjs`

@@ -3,8 +3,8 @@
 // Usage (needs @napi-rs/canvas, e.g. in a scratch folder: npm i @napi-rs/canvas@0.1.65, then NODE_PATH=<scratch>/node_modules):
 //   node scripts/store-screenshots.mjs <srcDir> <outDir> <profile> [cropTop] [cropBottom]
 //   profiles: phone | tablet-7 | tablet-10 (Google Play) · iphone-6.9 | iphone-6.3 | ipad-13 (App Store)
-//   e.g. node scripts/store-screenshots.mjs raw/phone store-assets/android/phone-screenshots phone
-//        node scripts/store-screenshots.mjs raw/iphone store-assets/ios/iphone-6.9 iphone-6.9 141 72
+//   e.g. node scripts/store-screenshots.mjs raw/phone ../../store-assets/android/phone-screenshots phone
+//        node scripts/store-screenshots.mjs raw/iphone ../../store-assets/ios/iphone-6.9 iphone-6.9 141 72
 // cropTop / cropBottom (source pixels) cut the Android status bar and navigation bar off the raw capture – required
 // for the App Store sets, which must not show Android system UI. Missing source files are skipped.
 // Fonts: Georgia Bold (the app's serif on iOS) for the headline, Segoe UI Semibold for the caption (Windows fonts;
